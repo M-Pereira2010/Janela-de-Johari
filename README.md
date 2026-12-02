@@ -2,13 +2,9 @@
 
 ## Sobre a atividade
 
-A atividade **Janela de Johari** foi realizada por **Miguel Pereira Nogueira**. Ela organiza características pessoais em quatro partes: **Aberto, Ponto Cego, Oculto e Desconhecido**.
+A atividade **Janela de Johari** é organiza características pessoais em quatro partes: **Aberto, Ponto Cego, Oculto e Desconhecido**.
 
 A proposta da atividade é registrar características que são conhecidas por mim e pelos outros, características que os outros percebem mas eu não, características que eu conheço sobre mim mas não mostro aos outros e características que ainda não são conhecidas por mim nem pelos outros.
-
-## Origem da atividade
-
-Esta documentação foi feita a partir da atividade preenchida de Janela de Johari enviada para este trabalho. O arquivo original contém uma página com o nome e os quatro quadrantes da Janela de Johari.
 
 ## Partes que coloquei na atividade
 
